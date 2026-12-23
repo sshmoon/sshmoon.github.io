@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenMinutes — Turn Voice Recordings Into Searchable, Organized Notes</title>
+<meta name="description" content="OpenMinutes is a free desktop workbench for MemoTalk S1 voice recordings. Import your audio, transcribe it to text automatically, organize it with AI classification, and search everything later. Simple Windows setup, no programming needed.">
+<meta name="keywords" content="OpenMinutes, voice recorder workbench, MemoTalk S1, audio transcription, speech to text, AI classification, recording organizer, Floatboat, workbench, SQLite, TypeScript, React">
+<meta name="author" content="OpenMinutes">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/sshmoon/OpenMinutes">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OpenMinutes — Turn Voice Recordings Into Searchable Notes">
+<meta property="og:description" content="Import MemoTalk S1 recordings, transcribe them automatically, classify them with AI, and search your entire recording history in seconds. Free and open source.">
+<meta property="og:url" content="https://github.com/sshmoon/OpenMinutes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenMinutes — Turn Voice Recordings Into Searchable Notes">
+<meta name="twitter:description" content="Import MemoTalk S1 recordings, transcribe them automatically, classify them with AI, and search your entire recording history in seconds.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  a.btn-main:hover { opacity: 0.88; transform: translateY(-1px); }
+  a.btn-second:hover { background-color: #eef1f9; }
+  @media (max-width: 640px) {
+    .wrap { padding: 24px 18px !important; }
+    h1 { font-size: 28px !important; line-height: 1.25 !important; }
+    h2 { font-size: 21px !important; }
+    .card { padding: 20px !important; }
+    a.btn-main, a.btn-second { display: block !important; text-align: center !important; }
+  }
+</style>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2430; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div class="wrap" style="max-width:860px; margin:0 auto; padding:48px 24px 72px 24px;">
+
+  <!-- HERO -->
+  <div style="background:linear-gradient(135deg, #4f46e5 0%, #0ea5e9 55%, #14b8a6 100%); border-radius:20px; padding:40px 34px; box-shadow:0 14px 34px rgba(79,70,229,0.28); color:#ffffff; text-align:center;">
+
+    <h1 style="margin:0 0 18px 0; font-size:38px; line-height:1.25; font-weight:800; letter-spacing:-0.5px; color:#ffffff;">🎙️ OpenMinutes - Turn Recordings Into Searchable Notes</h1>
+
+    <p style="margin:0 0 28px 0; font-size:18px; line-height:1.7; color:#eef2ff; max-width:640px; margin-left:auto; margin-right:auto;">
+      A friendly workbench for your MemoTalk S1 voice recorder. Import your recordings, get automatic transcripts, let AI sort them into categories, and search your entire history whenever you need to remember what was said.
+    </p>
+
+    <a class="btn-main" href="https://github.com/sshmoon/OpenMinutes/releases" style="display:inline-block; background-color:#ffffff; color:#3730a3; text-decoration:none; font-size:18px; font-weight:700; padding:16px 40px; border-radius:12px; box-shadow:0 8px 22px rgba(0,0,0,0.18); transition:all 0.15s ease;">Download OpenMinutes for Windows</a>
+
+    <p style="margin:16px 0 0 0; font-size:14px; color:#e0e7ff;">Visit this link to download the application.</p>
+  </div>
+
+  <!-- WHAT IS IT -->
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:28px; box-shadow:0 4px 18px rgba(31,36,48,0.07);">
+    <h2 style="margin:0 0 16px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">🎧 What OpenMinutes Does For You</h2>
+    <p style="margin:0 0 16px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      If you carry a voice recorder, you already know the problem: you end up with a folder full of audio files named things like REC_0042, and finding the one conversation where someone mentioned a date or a price means listening to hours of tape. OpenMinutes solves that in one place.
+    </p>
+    <p style="margin:0 0 16px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      It acts as a single desktop workbench for everything that happens after you press stop. Your recordings are pulled in from the recorder, turned into readable text, sorted into sensible groups, and stored safely on your own computer. Nothing needs to be uploaded anywhere by you, and you do not need to know anything about programming to use it.
+    </p>
+    <p style="margin:0; font-size:16px; line-height:1.75; color:#3b4252;">
+      OpenMinutes is an open-source implementation of the Floatboat Workbench concept, built for people who record meetings, lectures, interviews, voice memos, and personal notes, and who want those recordings to become something they can actually read and search later.
+    </p>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:24px; box-shadow:0 4px 18px rgba(31,36,48,0.07);">
+    <h2 style="margin:0 0 20px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">✨ Main Features</h2>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      <strong style="color:#1f2430;">Recording import.</strong> Connect your MemoTalk S1 recorder and bring your audio files into the workbench in bulk. Files are organized automatically so you always know where a recording came from and when it was captured.
+    </p>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      <strong style="color:#1f2430;">Automatic transcription.</strong> Your audio is converted into written text with speech-to-text processing. Instead of replaying a file to find one sentence, you simply read down the page.
+    </p>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      <strong style="color:#1f2430;">AI classification.</strong> Once a recording has text, OpenMinutes uses AI to recognize what kind of content it holds and files it into the right category. Meeting notes, interviews, shopping lists, and personal reminders each land where they belong without you lifting a finger.
+    </p>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      <strong style="color:#1f2430;">Search and review.</strong> Type a word, a name, or a topic and find every recording where it appears. The review view lets you skim transcripts quickly so you can reconstruct what was decided or promised.
+    </p>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      <strong style="color:#1f2430;">Local storage.</strong> Everything you import is kept in a local database on your own machine, so your recordings and transcripts stay with you and remain available even when you are offline.
+    </p>
+
+    <p style="margin:0; font-size:16px; line-height:1.75; color:#3b4252;">
+      <strong style="color:#1f2430;">Clean, familiar interface.</strong> The main window is built around a simple list of recordings with a reading pane, so anyone who has used a note-taking app will feel at home within a minute.
+    </p>
+  </div>
+
+  <!-- DOWNLOAD -->
+  <div style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:24px; box-shadow:0 8px 24px rgba(79,70,229,0.13); border:1px solid #e6e9f4;">
+    <h2 style="margin:0 0 16px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">📥 Download and Setup on Windows</h2>
+
+    <p style="margin:0 0 18px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      Getting started takes only a couple of minutes and does not require any technical skill. No separate tools, no command window, and no configuration files are needed on your side.
+    </p>
+
+    <p style="margin:0 0 22px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      Visit this link to download the application.
+    </p>
+
+    <div style="text-align:center; margin:0 0 26px 0;">
+      <a class="btn-main" href="https://github.com/sshmoon/OpenMinutes/releases" style="display:inline-block; background:linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; padding:16px 40px; border-radius:12px; box-shadow:0 10px 24px rgba(79,70,229,0.30); transition:all 0.15s ease;">Go to the Download Page</a>
+    </div>
+
+    <h3 style="margin:0 0 12px 0; font-size:19px; line-height:1.4; font-weight:700; color:#1f2430;">Step by step</h3>
+    <ol style="margin:0 0 0 0; padding-left:22px; font-size:16px; line-height:1.8; color:#3b4252;">
+      <li style="margin-bottom:10px;">Open the download page in your browser using the button above.</li>
+      <li style="margin-bottom:10px;">Find the newest release at the top of the page and open its list of files.</li>
+      <li style="margin-bottom:10px;">Save the Windows file to your computer and wait for the download to finish.</li>
+      <li style="margin-bottom:10px;">Open the downloaded file to start the application. Windows may show a security prompt asking whether you trust it; choose to keep and run it.</li>
+      <li style="margin-bottom:0;">The workbench window appears. You are ready to import your first recording.</li>
+    </ol>
+  </div>
+
+  <!-- FIRST STEPS -->
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:24px; box-shadow:0 4px 18px rgba(31,36,48,0.07);">
+    <h2 style="margin:0 0 16px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">🚀 Your First Recording</h2>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      Before you begin, connect your MemoTalk S1 recorder to the computer with its cable so the recordings can be reached. Then simply use the import area of the window to point OpenMinutes at the folder holding your audio files.
+    </p>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      The application copies the files into its own workspace and begins transcribing them. Longer recordings naturally take more time, so a short memo will finish almost immediately while an hour-long meeting will need a few minutes. You can keep using the window while this happens.
+    </p>
+
+    <p style="margin:0; font-size:16px; line-height:1.75; color:#3b4252;">
+      When transcription completes, the text appears next to the recording. Run the classification step and OpenMinutes will assign a category, after which the item shows up under the right heading in your library. From then on it is searchable like any other note.
+    </p>
+  </div>
+
+  <!-- REVIEW WORKFLOW -->
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:24px; box-shadow:0 4px 18px rgba(31,36,48,0.07);">
+    <h2 style="margin:0 0 16px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">🔍 Searching and Reviewing Later</h2>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      This is where the workbench really pays off. Weeks after a conversation, you remember that somebody mentioned a deadline but not which recording it was in. Type the word into the search box and OpenMinutes shows the matching recordings with the relevant text highlighted, so you can jump straight to the moment.
+    </p>
+
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      Categories make broad review easy as well. Open the meeting category to skim every meeting you have recorded this month, or open the personal category to find your own voice memos. Because transcripts are plain text, you can copy any passage into another document without retyping it.
+    </p>
+
+    <p style="margin:0; font-size:16px; line-height:1.75; color:#3b4252;">
+      Everything remains available offline. No internet connection is required to read your transcripts or browse your library.
+    </p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:24px; box-shadow:0 4px 18px rgba(31,36,48,0.07);">
+    <h2 style="margin:0 0 18px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">❓ Common Questions</h2>
+
+    <p style="margin:0 0 8px 0; font-size:16px; font-weight:700; line-height:1.6; color:#1f2430;">Is OpenMinutes free?</p>
+    <p style="margin:0 0 18px 0; font-size:16px; line-height:1.75; color:#3b4252;">Yes. It is an open-source project, so you can download, use, and share it at no cost.</p>
+
+    <p style="margin:0 0 8px 0; font-size:16px; font-weight:700; line-height:1.6; color:#1f2430;">Do I need to install anything else first?</p>
+    <p style="margin:0 0 18px 0; font-size:16px; line-height:1.75; color:#3b4252;">No. Downloading the application from the link above is the only step required before you can start importing recordings.</p>
+
+    <p style="margin:0 0 8px 0; font-size:16px; font-weight:700; line-height:1.6; color:#1f2430;">Where are my recordings stored?</p>
+    <p style="margin:0 0 18px 0; font-size:16px; line-height:1.75; color:#3b4252;">On your own computer, inside the workspace the application creates. Your audio and transcripts are kept locally and are not published anywhere.</p>
+
+    <p style="margin:0 0 8px 0; font-size:16px; font-weight:700; line-height:1.6; color:#1f2430;">The transcript is missing or a recording looks unfinished.</p>
+    <p style="margin:0 0 18px 0; font-size:16px; line-height:1.75; color:#3b4252;">Give it a little more time, especially for long files, then reopen the recording from your library. If it still looks incomplete, close and reopen the application once and review the item again.</p>
+
+    <p style="margin:0 0 8px 0; font-size:16px; font-weight:700; line-height:1.6; color:#1f2430;">Can I use it on a laptop without internet?</p>
+    <p style="margin:0 0 0 0; font-size:16px; line-height:1.75; color:#3b4252;">Your library and transcripts work entirely offline. An internet connection is only useful when you want to fetch updates or run certain AI features.</p>
+  </div>
+
+  <!-- SUPPORT -->
+  <div class="card" style="background-color:#ffffff; border-radius:16px; padding:32px 30px; margin-top:24px; box-shadow:0 4px 18px rgba(31,36,48,0.07);">
+    <h2 style="margin:0 0 16px 0; font-size:24px; line-height:1.35; font-weight:700; color:#1f2430;">💬 Getting Help and Staying Updated</h2>
+    <p style="margin:0 0 14px 0; font-size:16px; line-height:1.75; color:#3b4252;">
+      New versions are published on the download page linked above, so it is worth checking back occasionally for improvements to transcription quality and classification accuracy. If something does not behave as expected, open an issue on the project page and describe what you did and what you saw; screenshots help a great deal.
+    </p>
+    <p style="margin:0; font-size:16px; line-height:1.75; color:#3b4252;">
+      OpenMinutes is built for people who record a lot and want those recordings to stay useful. Import once, and your spoken words become text you can search for years to come.
+    </p>
+  </div>
+
+  <div style="text-align:center; margin-top:34px;">
+    <a class="btn-second" href="https://github.com/sshmoon/OpenMinutes/releases" style="display:inline-block; background-color:#ffffff; color:#3730a3; text-decoration:none; font-size:17px; font-weight:700; padding:15px 36px; border-radius:12px; border:2px solid #4f46e5; transition:all 0.15s ease;">Download OpenMinutes</a>
+  </div>
+
+  <p style="margin:34px 0 0 0; text-align:center; font-size:14px; line-height:1.7; color:#7b8499;">
+    OpenMinutes — recording import, transcription, AI classification, and review in one local workbench. Open-source implementation of the Floatboat Workbench concept.
+  </p>
+
+</div>
+</body>
+</html>
